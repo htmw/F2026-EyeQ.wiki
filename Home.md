@@ -2,7 +2,7 @@
   <img src="images/dual_logo.png" alt="Dual logo" width="180">
 </p>
 
-# Dual: Ocular Disease Screener
+<h1 align="center">Dual Ocular Disease Screener</h1>
 
 ***
 
