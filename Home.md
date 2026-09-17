@@ -8,9 +8,7 @@
 
 # Project Description
 
-Dual screens a single fundus (retinal) photo for two eye conditions, cataract and glaucoma, at once. It uses one CNN backbone with two binary classification heads, trained on the ODIR-5K dataset, so one upload covers both screenings instead of two separate tests.
-
-_(used for now)_
+Dual is a triage tool that screens a single fundus (retinal) photo for two eye conditions, cataract and glaucoma, at the same time. One CNN with a shared backbone and two binary heads, trained only on ODIR-5K, returns a calibrated risk score for each condition. When the image is poor or the model is uncertain, it answers "uncertain, refer" instead of guessing. It flags eyes for a clinician to review and does not make a diagnosis.
 
 ***
 
@@ -38,9 +36,16 @@ _(used for now)_
 
 # Project Design
 
-Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary classification heads on top: one for cataract, one for glaucoma. Labels are derived per image from the ODIR-5K dataset, split by patient ID so a patient's left and right eye photos stay together across train/val/test. Training combines two binary cross-entropy losses, one per head, weighted to handle the imbalance between normal and disease-positive images. Evaluation tracks precision, recall, F1, and AUROC per condition rather than raw accuracy. Inference is served through a FastAPI backend with a React frontend for photo upload.
+Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary classification heads: one for cataract, one for glaucoma.
 
-_(draft, refine as the design firms up)_
+**Core Design**
+
+- **Data:** Trained only on ODIR-5K, with labels derived per eye and a patient-level split so both eyes stay in the same split.
+- **Evaluation:** AUROC with confidence intervals, sensitivity, specificity, and F1 per condition, not raw accuracy.
+- **External validation:** The headline result. Tested on four datasets it never trains on. Only one of them tests cataract, reported as a limitation.
+- **Multi-task ablation:** Single-disease models compared with the shared two-head model to test whether sharing the backbone helps.
+- **Calibration and abstention:** Returns a calibrated risk score, or "uncertain, refer" for low-quality images or low confidence. Thresholds and calibration are fitted on internal validation data only.
+- **Safety checks:** Blur and media-opacity checks for cataract, and Grad-CAM checks that the glaucoma head looks at the optic disc.
 
 ***
 
@@ -48,13 +53,25 @@ _(draft, refine as the design firms up)_
 
 | Category | Technology | Logo | Use Case |
 |---|---|:---:|---|
-| Language | Python | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30"> | Core language for the model and backend. |
-| Machine Learning | PyTorch | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="30"> | Trains the shared CNN backbone and both binary classification heads. |
-| Backend | FastAPI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="30"> | Serves the trained model as an inference API. |
-| Frontend | React | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30"> | Frontend for uploading a fundus photo and viewing screening results. |
-| Dataset | Kaggle (ODIR-5K mirror) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30"> | Source for the ODIR-5K fundus image dataset used to train both heads. |
+| Model / ML | Python | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30"> | Core language for the model and backend. |
+| Model / ML | PyTorch | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="30"> | Trains the shared CNN backbone and both binary classification heads. |
+| Model / ML | OpenCV | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-plain.svg" width="30"> | Image preprocessing and the blur/media-opacity checks run before scoring a photo. |
+| Model / ML | Weights & Biases | | Tracks training runs and the multi-task ablation experiments. |
+| Model / ML | Kaggle (ODIR-5K mirror) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30"> | Source for the ODIR-5K dataset used to train both heads. |
+| Backend | FastAPI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30"> | Serves the trained model as an inference API. |
+| Backend | PostgreSQL | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Stores screening results and app data. |
+| Backend | Object Storage | | Stores uploaded fundus photos and model checkpoints. |
+| Frontend | HTML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30"> | Markup for the upload and results pages. |
+| Frontend | CSS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30"> | Styling for the frontend. |
+| Frontend | JavaScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"> | Client-side interactivity. |
+| Frontend | React / Next.js | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
+| Infra & Tooling | Docker | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30"> | Containerizes the backend for consistent dev and deploy environments. |
+| Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, and this wiki. |
+| Infra & Tooling | GitHub Actions | | CI pipeline for tests and deployment. |
+| Infra & Tooling | Vercel / Render | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosting for the frontend and backend (still deciding between the two). |
+| Infra & Tooling | Cloud GPU | | Training compute for the CNN. |
 
-_(draft, rows for database, hosting, and dev tools will be added once those decisions are made. Icons via [devicon.dev](https://devicon.dev).)_
+_(icons via [devicon.dev](https://devicon.dev); a few tools above have no devicon logo, so those cells are left blank rather than guessed)_
 
 ***
 
