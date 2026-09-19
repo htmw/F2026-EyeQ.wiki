@@ -8,7 +8,7 @@
 
 # Project Description
 
-Dual is a triage tool that screens a single fundus (retinal) photo for two eye conditions, cataract and glaucoma, at the same time. One CNN with a shared backbone and two binary heads, trained only on ODIR-5K, returns a calibrated risk score for each condition. When the image is poor or the model is uncertain, it answers "uncertain, refer" instead of guessing. It flags eyes for a clinician to review and does not make a diagnosis.
+The Dual Ocular Disease Screener (DUAL) is a web-based triage tool that screens a single fundus (retinal) photo for two eye conditions, cataract and glaucoma, at the same time. It is built for primary care physicians, optometrists and at-risk patients who need a quick signal on whether to see an eye specialist. One CNN with a shared backbone and two binary heads, trained only on ODIR-5K, returns a calibrated risk score for each condition and a heatmap of the image regions the model focused on. When the image is poor or the model is uncertain, it answers "uncertain, refer" instead of guessing. It flags eyes for review and does not make a diagnosis.
 
 ***
 
@@ -83,6 +83,9 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 ## Sprint Burndown Charts and Completed Tasks
 
 - [Sprint 0 Completed Tasks]()
+
+
+
 
 ## Sprint Planning
 
