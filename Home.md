@@ -21,7 +21,7 @@ Dual is a triage tool that screens a single fundus (retinal) photo for two eye c
     <td align="center" valign="center"><img src="images/Shridhi_1000x1000.png" width="250"><br />Shridhi Patel<br />(<a href="mailto:sp17432n@pace.edu">sp17432n@pace.edu</a>)<br />(<a href="mailto:patelshridhi15@gmail.com">patelshridhi15@gmail.com</a>)<br />placeholder-title</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami K Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoami.k.khona@gmail.com">bhoami.k.khona@gmail.com</a>)<br />placeholder-title</td>
+    <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoami19@gmail.com">bhoami19@gmail.com</a>)<br />placeholder-title</td>
     <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />placeholder-title</td>
     <td align="center" valign="center"><img src="images/Ansh_1000x1000.png" width="250"><br />Ansh Kevadiya<br />(<a href="mailto:ak61253n@pace.edu">ak61253n@pace.edu</a>)<br />(<a href="mailto:kevadiyaansh1802@gmail.com">kevadiyaansh1802@gmail.com</a>)<br />placeholder-title</td>
   </tr>
@@ -67,11 +67,7 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 | Frontend | React / Next.js | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
 | Infra & Tooling | Docker | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30"> | Containerizes the backend for consistent dev and deploy environments. |
 | Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, and this wiki. |
-| Infra & Tooling | GitHub Actions | | CI pipeline for tests and deployment. |
 | Infra & Tooling | Vercel / Render | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosting for the frontend and backend (still deciding between the two). |
-| Infra & Tooling | Cloud GPU | | Training compute for the CNN. |
-
-_(icons via [devicon.dev](https://devicon.dev); a few tools above have no devicon logo, so those cells are left blank rather than guessed)_
 
 ***
 
@@ -81,8 +77,8 @@ _(icons via [devicon.dev](https://devicon.dev); a few tools above have no devico
 
 ### Sprint 0
 
-- 1a) [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
-- 1b) [Deliverable 1 Presentation Slide as PowerPoint]() | [Deliverable 1 Presentation Slide as PDF]()
+- 0a) [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]()
+- 0b) [View Deliverable 1 Presentation Slides as PDF]() | [Download Deliverable 1 Presentation Slides as PowerPoint]()
 
 ## Sprint Burndown Charts and Completed Tasks
 
@@ -98,5 +94,4 @@ _(icons via [devicon.dev](https://devicon.dev); a few tools above have no devico
 
 ## Team working agreement
 
-- [Team working agreement as Word Document]()
-- [Team working agreement as PDF]()
+- [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
