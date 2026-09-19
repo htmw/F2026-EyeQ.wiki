@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="images/dual_logo.png" alt="Dual logo" width="180">
-</p>
+<div align="center">
+
+<img src="images/dual_logo.png" alt="Dual logo" width="180">
 
 # Dual Ocular Disease Screener
+
+</div>
 
 ***
 
