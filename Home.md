@@ -80,7 +80,7 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 ### Sprint 0
 
 - 0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
-- 0b) [View Deliverable 1 Presentation Slides as PDF]() | [Download Deliverable 1 Presentation Slides as PowerPoint]()
+- 0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
 
 ## Sprint Burndown Charts and Completed Tasks
 
