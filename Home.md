@@ -84,7 +84,7 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ## Sprint Burndown Charts and Completed Tasks
 
-- [Sprint 0 Completed Tasks]()
+- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
 
 
 
