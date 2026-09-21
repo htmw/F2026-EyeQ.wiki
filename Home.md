@@ -95,7 +95,7 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ## Retrospectives
 
-- [Sprint 0 Retrospectives (recording)]()
+- [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
 
 ## Team working agreement
 
