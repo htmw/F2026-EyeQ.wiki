@@ -10,10 +10,9 @@
 
 # Project Description
 
-The Dual Ocular Disease Screener (DUAL) is a web-based triage tool that screens a single fundus (retinal) photo for two eye conditions, cataract and glaucoma, at the same time. It is built for primary care physicians, optometrists and at-risk patients who need a quick signal on whether to see an eye specialist. One CNN with a shared backbone and two binary heads, trained only on ODIR-5K, returns a calibrated risk score for each condition and a heatmap of the image regions the model focused on. When the image is poor or the model is uncertain, it answers "uncertain, refer" instead of guessing. It flags eyes for review and does not make a diagnosis.
+The Dual Ocular Disease Screener is a web application that analyzes a fundus image of the eye and gives separate risk results for cataract and glaucoma. It is built for primary care physicians, optometrists, and patients who may be at risk and need a quick way to know if they should see an eye specialist. One shared deep learning model analyzes the image for both conditions and shows a heatmap of the parts of the image that were important for the result. If the image quality is not good or the model is not confident, the system recommends referring the patient to a specialist instead of giving a confident result. The model is also tested on independent external datasets to show how well it works on new data.
 
-[Project Description as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/project_description/Project_Description.pdf) | [Project Description as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/project_description/Project_Description.docx)
-
+[Project Description as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/project_description/Project_Description.docx)
 ***
 
 # Team Members
