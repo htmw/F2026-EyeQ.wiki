@@ -100,4 +100,4 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ## Team working agreement
 
-- [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
+- [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Download Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
