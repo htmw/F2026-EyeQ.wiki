@@ -91,7 +91,7 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ## Sprint Planning
 
-- [Sprint 1 Planning (recording)]()
+- [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
 
 ## Retrospectives
 
