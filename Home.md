@@ -101,3 +101,19 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 ## Team working agreement
 
 - [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Download Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
+
+***
+
+# Additional Project Artifacts
+
+***
+
+## Product Personas
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="images/Helen%20Whitfield.jpeg" width="250"><br /><b>Helen Whitfield</b><br />ROLE_1<br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_1_Helen_Whitfield.docx.pdf">Persona PDF</a></td>
+    <td align="center" valign="center"><img src="images/Arun%20Desai.jpeg" width="250"><br /><b>Arun Desai</b><br />ROLE_2<br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_2_Arun_Desai.docx.pdf">Persona PDF</a></td>
+    <td align="center" valign="center"><img src="images/Dr.%20Maya%20Rao.jpeg" width="250"><br /><b>Dr. Maya Rao</b><br />ROLE_3<br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_3_Maya_Rao.docx.pdf">Persona PDF</a></td>
+  </tr>
+</table>
