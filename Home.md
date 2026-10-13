@@ -62,12 +62,12 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 | Model / ML | Weights & Biases | | Tracks training runs and the multi-task ablation experiments. |
 | Model / ML | Kaggle (ODIR-5K mirror) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30"> | Source for the ODIR-5K dataset used to train both heads. |
 | Backend | FastAPI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30"> | Serves the trained model as an inference API. |
-| Backend | PostgreSQL | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Stores screening results and app data. |
+| Backend | SQLite | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="30"> | Stores screening results and app data. |
 | Backend | Object Storage | | Stores uploaded fundus photos and model checkpoints. |
 | Frontend | HTML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30"> | Markup for the upload and results pages. |
 | Frontend | CSS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30"> | Styling for the frontend. |
 | Frontend | JavaScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"> | Client-side interactivity. |
-| Frontend | React / Next.js | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
+| Frontend | React + Vite | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
 | Infra & Tooling | Docker | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30"> | Containerizes the backend for consistent dev and deploy environments. |
 | Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, and this wiki. |
 | Infra & Tooling | Vercel / Render | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosting for the frontend and backend (still deciding between the two). |
@@ -83,24 +83,37 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 - 0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
 - 0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
 
+### Sprint 1
+
+- 2a) [Watch Deliverable 2 Presentation Video](https://youtu.be/TODO_SPRINT1_PRESENTATION) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
+- 2b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
+- 2c) [Prototype](https://TODO-VERCEL-LINK.vercel.app)
+- 2d) [Watch Sprint 1 Demo](https://youtu.be/TODO_SPRINT1_DEMO) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
+- 2e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/backend)
+
 ## Sprint Burndown Charts and Completed Tasks
 
 - [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
-
-
-
+- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team1/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
 
 ## Sprint Planning
 
 - [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
+- [Sprint 2 Planning (recording)](https://youtu.be/TODO_SPRINT2_PLANNING) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
 
 ## Retrospectives
 
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
+- [Sprint 1 Retrospectives (recording)](https://youtu.be/TODO_SPRINT1_RETRO) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
 
 ## Team working agreement
 
 - [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Download Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
+
+## Architecture Diagram
+
+- [Conceptual Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png)
+- [Sequence Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.png)
 
 ***
 
@@ -117,3 +130,15 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
     <td align="center" valign="center"><img src="images/Dr.%20Maya%20Rao.jpeg" width="250"><br /><b>Dr. Maya Rao</b><br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_3_Maya_Rao.docx.pdf">Primary Care Physician Persona PDF</a></td>
   </tr>
 </table>
+
+## User Stories w/ Acceptance Criteria
+
+- [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+
+## Acceptance Criteria
+
+- [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/user_stories/DUAL_Acceptance_Criteria.pdf) | [View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/user_stories/DUAL_Acceptance_Criteria.xlsx)
+
+## Application Test Cases
+
+- [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
