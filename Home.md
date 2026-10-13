@@ -25,7 +25,7 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
   </tr>
   <tr>
     <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoami19@gmail.com">bhoami19@gmail.com</a>)<br />Frontend Developer</td>
-    <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />Data Pipeline Developer</td>
+    <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />Data Pipeline, Backed Developer</td>
     <td align="center" valign="center"><img src="images/Ansh_1000x1000.png" width="250"><br />Ansh Kevadiya<br />(<a href="mailto:ak61253n@pace.edu">ak61253n@pace.edu</a>)<br />(<a href="mailto:kevadiyaansh1802@gmail.com">kevadiyaansh1802@gmail.com</a>)<br />ML Developer, Cataract Lead</td>
   </tr>
   <tr>
@@ -85,11 +85,11 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ### Sprint 1
 
-- 2a) [Watch Deliverable 2 Presentation Video](https://youtu.be/TODO_SPRINT1_PRESENTATION) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
-- 2b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
-- 2c) [Prototype](https://TODO-VERCEL-LINK.vercel.app)
-- 2d) [Watch Sprint 1 Demo](https://youtu.be/TODO_SPRINT1_DEMO) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
-- 2e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/backend)
+- 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/TODO_SPRINT1_PRESENTATION) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
+- 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
+- 1c) [Prototype](https://TODO-VERCEL-LINK.vercel.app)
+- 1d) [Watch Sprint 1 Demo](https://youtu.be/TODO_SPRINT1_DEMO) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
+- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 
