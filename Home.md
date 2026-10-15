@@ -39,16 +39,92 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
 
 # Project Design
 
-Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary classification heads: one for cataract, one for glaucoma.
+Dual uses a shared ResNet-50 backbone, pretrained on ImageNet, with two binary classification heads: one for cataract, one for glaucoma.
 
 **Core Design**
 
-- **Data:** Trained only on ODIR-5K, with labels derived per eye and a patient-level split so both eyes stay in the same split.
+- **Data:** Trained only on ODIR-5K, with labels derived per eye and a patient-level split, so a patient's two eyes never end up in different groups among train, validation and test.
 - **Evaluation:** AUROC with confidence intervals, sensitivity, specificity, and F1 per condition, not raw accuracy.
 - **External validation:** The headline result. Tested on four datasets it never trains on. Only one of them tests cataract, reported as a limitation.
 - **Multi-task ablation:** Single-disease models compared with the shared two-head model to test whether sharing the backbone helps.
 - **Calibration and abstention:** Returns a calibrated risk score, or "uncertain, refer" for low-quality images or low confidence. Thresholds and calibration are fitted on internal validation data only.
 - **Safety checks:** Blur and media-opacity checks for cataract, and Grad-CAM checks that the glaucoma head looks at the optic disc.
+
+**Architecture** (read left to right)
+
+```mermaid
+flowchart LR
+  subgraph DATA["1. Data (scripts/)"]
+    XLSX["labels/data.xlsx<br/>ODIR-5K diagnoses"] --> LAB["build_eye_labels.py<br/>eye_labels_task6.csv<br/>one row per eye"]
+    LAB --> SPL["split_dataset.py<br/>eye_labels_task7.csv<br/>train / validation / test<br/>+ holdout, excluded"]
+    CHK["verify_labels.py<br/>check_dataset_overlap.py"] -. checks .-> SPL
+  end
+  EXT["External test sets<br/>ORIGA, DRISHTI-GS, ACRIMA,<br/>retina_dataset_2016"] --> EXTLAB["build_external_labels.py<br/>labels/external/*.csv<br/>split = test"]
+  SPL -- "ODIR-5K: training,<br/>validation, internal test" --> PRE["preprocess_images.py<br/>fundus crop, centered-square<br/>fallback, 512 x 512"]
+  EXTLAB -- "evaluation only,<br/>never training or tuning" --> PRE
+  subgraph MODEL["2. Models: ablation, 3 seeds each"]
+    BB["SharedResNetBackbone<br/>ResNet-50"]
+    BB --> SH["Shared: DualNet<br/>cataract + glaucoma heads"]
+    BB --> GO["Glaucoma only: GlaucomaNet"]
+    BB --> CO["Cataract only: CataractOnlyNet"]
+  end
+  PRE --> BB
+  REL[("GitHub Releases<br/>model checkpoints")]
+  SH -. "best checkpoint<br/>per seed" .-> REL
+  GO -. "best checkpoint<br/>per seed" .-> REL
+  CO -. "best checkpoint<br/>per seed" .-> REL
+  SH --> CAL["3. Calibration, uncertainty<br/>cutoff, thresholds<br/>Platt, per model, head and seed<br/>fit on validation only, not frozen yet"]
+  GO --> CAL
+  CO --> CAL
+  CAL --> EVAL["4. Evaluation, read once after freeze<br/>internal test + external sets<br/>haze check: 63 media-opacity eyes<br/>uncertain check: 21 low-quality eyes"]
+  BB --> GC["Grad-CAM disc check<br/>ORIGA + DRISHTI-GS"]
+  subgraph APP["5. Screening app"]
+    UI["React web app<br/>Vite"] <--> API["FastAPI"]
+    API <--> DB[("SQLite<br/>+ stored photo files")]
+  end
+  CAL -- "frozen model<br/>(mock model in Sprint 1)" --> API
+```
+
+**One screening, step by step** (read top to bottom)
+
+```mermaid
+sequenceDiagram
+  actor U as Optometrist
+  participant App as React app
+  participant API as FastAPI
+  participant Q as Quality check
+  participant P as Preprocess
+  participant M as DUAL model
+  participant C as Calibrator
+  participant G as Grad-CAM
+  participant DB as SQLite
+  Note over M,G: Sprint 1: mock model and mock heatmaps (real model in Sprint 3)
+  U->>App: choose patient and eye, upload photo
+  App->>API: POST /images
+  API->>Q: check photo quality
+  Q-->>API: passed or failed, with reason
+  API->>DB: save image and quality status
+  alt quality failed
+    API-->>App: failed, with reason (for example too dark)
+    App-->>U: alert: retake or upload another photo
+  else quality passed
+    API-->>App: passed
+    U->>App: Screen this photo
+    App->>API: POST /screenings
+    API->>P: preprocess photo
+    P->>P: fundus crop or centered-square fallback, 512 x 512
+    P->>M: image tensor
+    M->>C: raw cataract and glaucoma scores
+    C->>C: calibrate, check uncertainty first, then apply disease threshold if confident
+    C-->>API: per condition: Refer, No concern or Uncertain, refer
+    API->>API: overall for the eye: Refer if any condition is Refer or uncertain
+    API->>G: request cataract and glaucoma heatmaps
+    G-->>API: heatmaps
+    API->>DB: save screening, condition results, heatmaps, model version
+    API-->>App: screening result
+    App-->>U: Results screen: overall result, one chip per condition, heatmap
+  end
+```
 
 ***
 
@@ -112,8 +188,8 @@ Dual uses a shared ResNet backbone, pretrained on ImageNet, with two binary clas
 
 ## Architecture Diagram
 
-- [Conceptual Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png)
-- [Sequence Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.png)
+- [Conceptual Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.mmd)
+- [Sequence Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.mmd)
 
 ***
 
