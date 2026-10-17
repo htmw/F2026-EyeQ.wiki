@@ -211,10 +211,6 @@ sequenceDiagram
 
 - [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
 
-## Acceptance Criteria
-
-- [View Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/user_stories/DUAL_Acceptance_Criteria.pdf) | [View Acceptance Criteria Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/user_stories/DUAL_Acceptance_Criteria.xlsx)
-
 ## Application Test Cases
 
 - [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
