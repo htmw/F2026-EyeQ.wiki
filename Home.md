@@ -165,7 +165,7 @@ sequenceDiagram
 - 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
 - 1c) [Prototype](https://TODO-VERCEL-LINK.vercel.app)
 - 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
-- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/TODO_SPRINT1_COMMIT/backend)
+- - 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333/backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 
