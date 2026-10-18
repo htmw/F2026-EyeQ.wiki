@@ -161,7 +161,7 @@ sequenceDiagram
 
 ### Sprint 1
 
-- 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/TODO_SPRINT1_PRESENTATION) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
+- 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/z8uH5ckdVxc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
 - 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
 - 1c) [Prototype](https://TODO-VERCEL-LINK.vercel.app)
 - 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
@@ -175,12 +175,12 @@ sequenceDiagram
 ## Sprint Planning
 
 - [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
-- [Sprint 2 Planning (recording)](https://youtu.be/TODO_SPRINT2_PLANNING) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
+- [Sprint 2 Planning (recording)](https://youtu.be/oZ745z5M950) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
 
 ## Retrospectives
 
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
-- [Sprint 1 Retrospectives (recording)](https://youtu.be/TODO_SPRINT1_RETRO) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
+- [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
 
 ## Team working agreement
 
