@@ -25,7 +25,7 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
   </tr>
   <tr>
     <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoami19@gmail.com">bhoami19@gmail.com</a>)<br />Full Stack Developer</td>
-    <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />Data Pipeline, Backed Developer</td>
+    <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />Data Pipeline, Backend Developer</td>
     <td align="center" valign="center"><img src="images/Ansh_1000x1000.png" width="250"><br />Ansh Kevadiya<br />(<a href="mailto:ak61253n@pace.edu">ak61253n@pace.edu</a>)<br />(<a href="mailto:kevadiyaansh1802@gmail.com">kevadiyaansh1802@gmail.com</a>)<br />ML Developer, Cataract Lead</td>
   </tr>
   <tr>
@@ -138,15 +138,15 @@ sequenceDiagram
 | Model / ML | Weights & Biases | | Tracks training runs and the multi-task ablation experiments. |
 | Model / ML | Kaggle (ODIR-5K mirror) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30"> | Source for the ODIR-5K dataset used to train both heads. |
 | Backend | FastAPI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30"> | Serves the trained model as an inference API. |
-| Backend | SQLite | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="30"> | Stores screening results and app data. |
-| Backend | Object Storage | | Stores uploaded fundus photos and model checkpoints. |
+| Backend | Supabase (PostgreSQL) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Database for users, sessions, patients, screenings and results. |
+| Backend | Supabase Storage | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="30"> | Stores uploaded fundus photos, preprocessed photos and heatmaps. |
 | Frontend | HTML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30"> | Markup for the upload and results pages. |
 | Frontend | CSS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30"> | Styling for the frontend. |
 | Frontend | JavaScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"> | Client-side interactivity. |
 | Frontend | React + Vite | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
-| Infra & Tooling | Docker | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30"> | Containerizes the backend for consistent dev and deploy environments. |
-| Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, and this wiki. |
-| Infra & Tooling | Vercel / Render | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosting for the frontend and backend (still deciding between the two). |
+| Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, model checkpoints (GitHub Releases) and this wiki. |
+| Infra & Tooling | Vercel | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosts the frontend. |
+| Infra & Tooling | Render | | Hosts the back end API. |
 
 ***
 
@@ -170,7 +170,7 @@ sequenceDiagram
     3. In the same browser, open the [prototype](https://dual-eyeq-frontend.vercel.app/) and use the menu to go to Upload or History.
   - Known limitations: reloading any page other than Home shows a 404; the doctor name and the Sign Out button in the top bar are placeholders; Safari may block the sign-in, so use Chrome. All patients are fictional and the scores come from a mock model.
 - 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
-- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/33bf1ba9a02f7ad0f3ff02a61017b4c8f8268333/backend)
+- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d/backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 
