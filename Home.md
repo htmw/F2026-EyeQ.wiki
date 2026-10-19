@@ -170,7 +170,7 @@ sequenceDiagram
     3. In the same browser, open the [prototype](https://dual-eyeq-frontend.vercel.app/) and use the menu to go to Upload or History.
   - Known limitations: reloading any page other than Home shows a 404; the doctor name and the Sign Out button in the top bar are placeholders; Safari may block the sign-in, so use Chrome. All patients are fictional and the scores come from a mock model.
 - 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
-- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/e2c34a02b90f5d0f2a73a90adcb406f98a86f51d/backend)
+- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 
