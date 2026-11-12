@@ -12,7 +12,7 @@
 
 The Dual Ocular Disease Screener is a web application that analyzes a fundus image of the eye and gives separate risk results for cataract and glaucoma. It is built for primary care physicians, optometrists, and patients who may be at risk and need a quick way to know if they should see an eye specialist. One shared deep learning model analyzes the image for both conditions and shows a heatmap of the parts of the image that were important for the result. If the image quality is not good or the model is not confident, the system recommends referring the patient to a specialist instead of giving a confident result. The model is also tested on independent external datasets to show how well it works on new data.
 
-[Project Description as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/project_description/Project_Description.docx)
+[Project Description as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/project_description/Project_Description.docx)
 ***
 
 # Team Members
@@ -76,13 +76,13 @@ flowchart LR
   SH --> CAL["Step 3: Calibration, uncertainty<br/>cutoff, thresholds<br/>Platt, per model, head and seed<br/>90% sensitivity floor<br/>fit on validation only, frozen"]
   GO --> CAL
   CO --> CAL
-  CAL --> EVAL["Step 4: Evaluation, read once after freeze<br/>internal test + external sets<br/>haze check: 63 media-opacity eyes<br/>uncertain check: 21 low-quality eyes"]
-  BB --> GC["Grad-CAM disc check<br/>ORIGA + DRISHTI-GS"]
+  CAL --> EVAL["Step 4: Evaluation, read once after freeze<br/>internal test + external sets<br/>haze check: 63 media-opacity eyes<br/>uncertain check: 21 low-quality eyes<br/>shared vs single-disease models:<br/>paired AUROC differences"]
+  CAL -- "frozen shared model,<br/>seed 42" --> GC["Safety checks<br/>glaucoma Grad-CAM: optic disc hits,<br/>ORIGA + DRISHTI-GS<br/>cataract Grad-CAM: internal test examples<br/>synthetic blur: validation photos"]
   subgraph APP["Step 5: Screening app"]
     UI["React web app<br/>Vite, hosted on Vercel"] <--> API["FastAPI<br/>hosted on Render"]
     API <--> DB[("Supabase<br/>PostgreSQL + Storage")]
   end
-  CAL -- "frozen shared model, seed 42<br/>(mock model in Sprint 1)" --> API
+  CAL -- "frozen shared model, seed 42<br/>(app uses a mock model<br/>in Sprints 1 and 2)" --> API
 ```
 
 **One screening, step by step** (read top to bottom)
@@ -98,7 +98,7 @@ sequenceDiagram
   participant C as Calibrator
   participant G as Grad-CAM
   participant DB as Supabase (PostgreSQL + Storage)
-  Note over M,G: Sprint 1: mock model and mock heatmaps (real model in Sprint 3)
+  Note over M,G: Sprints 1 and 2: mock model and mock heatmaps (real model in Sprint 3)
   U->>App: choose patient and eye, upload photo
   App->>API: POST /images
   API->>Q: check photo quality
@@ -150,51 +150,72 @@ sequenceDiagram
 
 ***
 
+# DUAL Final Artifacts
+
+## Application Manuals
+
+### DUAL Technical Paper
+
+- View Technical Paper as PDF | Download Technical Paper as Word Document | LaTeX source *(links to be added)*
+
+***
+
 # CS691 Deliverables
 
 ## Presentations (Sprint Reviews)
 
 ### Sprint 0
 
-- 0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
-- 0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
+- 0a) [Watch Deliverable 1 Presentation Video](https://youtu.be/MKwnRQnzVYg) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.mp4)
+- 0b) [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_0/Sprint_0_Presentation.pdf) | [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_0/Sprint_0_Presentation.pptx)
 
 ### Sprint 1
 
-- 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/z8uH5ckdVxc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
-- 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
+- 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/z8uH5ckdVxc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
+- 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
 - 1c) [Prototype (live app)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs](https://dual-eyeq-backend.onrender.com/docs)
   - To sign in and test (temporary, until the in-app login screen is added in Sprint 2):
     1. Open the [Back-End API Docs](https://dual-eyeq-backend.onrender.com/docs). The first load can take up to a minute while the server wakes up.
     2. Open **POST /auth/login**, click **Try it out**, replace the request body with `{"email": "demo.clinician@example.com", "password": "demo"}`, then click **Execute**.
     3. In the same browser, open the [prototype](https://dual-eyeq-frontend.vercel.app/) and use the menu to go to Upload or History.
   - Known limitations: reloading any page other than Home shows a 404; the doctor name and the Sign Out button in the top bar are placeholders; Safari may block the sign-in, so use Chrome. All patients are fictional and the scores come from a mock model.
-- 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
-- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879) | [Front-End Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-Team1/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/backend)
+- 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
+- 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/backend)
+
+### Sprint 2
+
+- 2a) Watch Deliverable 3 Presentation Video | Click here to download mp4 File *(links to be added)*
+- 2b) View Deliverable 3 Presentation Slides as PDF | Download Deliverable 3 Presentation Slides as PowerPoint *(links to be added)*
+- 2c) Watch Sprint 2 Demo | Click here to download mp4 File *(links to be added)*
+- 2d) View all Sprint 2 Source Code | Front-End Source Code | Back-End Source Code *(links to be added)*
 
 ## Sprint Burndown Charts and Completed Tasks
 
-- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
-- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-Team1/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-Team1/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
+- [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
+- [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
+- Sprint 2 Burndown Chart | Sprint 2 Completed Tasks *(links to be added)*
 
 ## Sprint Planning
 
-- [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
-- [Sprint 2 Planning (recording)](https://youtu.be/oZ745z5M950) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
+- [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
+- [Sprint 2 Planning (recording)](https://youtu.be/oZ745z5M950) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
+- Sprint 3 Planning (recording) | Click here to download mp4 File *(links to be added)*
 
 ## Retrospectives
 
-- [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
-- [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-Team1/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
+- [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
+- [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
+- Sprint 2 Retrospectives (recording) | Click here to download mp4 File *(links to be added)*
 
 ## Team working agreement
 
-- [Team working agreement as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Download Team working agreement as Word Document](https://github.com/htmw/F2026-Team1/raw/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
+- [Team working agreement as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/team_agreement/EyeQ_Working_Agreement.pdf) | [Download Team working agreement as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/team_agreement/EyeQ_Working_Agreement.docx)
 
 ## Architecture Diagram
 
-- [Conceptual Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Conceptual_Diagram.mmd)
-- [Sequence Diagram](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-Team1/blob/main/documents/architecture_diagrams/Sequence_Diagram.mmd)
+- [Conceptual Diagram](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Conceptual_Diagram.mmd)
+- [Sequence Diagram](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.mmd)
+- [Class Diagram (UML)](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.mmd)
 
 ***
 
@@ -206,16 +227,18 @@ sequenceDiagram
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="images/Helen%20Whitfield.jpeg" width="250"><br /><b>Helen Whitfield</b><br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_1_Helen_Whitfield.docx.pdf">Patient Persona PDF</a></td>
-    <td align="center" valign="center"><img src="images/Arun%20Desai.jpeg" width="250"><br /><b>Arun Desai</b><br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_2_Arun_Desai.docx.pdf">Screening Technician Persona PDF</a></td>
-    <td align="center" valign="center"><img src="images/Dr.%20Maya%20Rao.jpeg" width="250"><br /><b>Dr. Maya Rao</b><br /><a href="https://github.com/htmw/F2026-Team1/blob/main/documents/personas/DUAL_Persona_3_Maya_Rao.docx.pdf">Primary Care Physician Persona PDF</a></td>
+    <td align="center" valign="center"><img src="images/Helen%20Whitfield.jpeg" width="250"><br /><b>Helen Whitfield</b><br /><a href="https://github.com/htmw/F2026-EyeQ/blob/main/documents/personas/DUAL_Persona_1_Helen_Whitfield.docx.pdf">Patient Persona PDF</a></td>
+    <td align="center" valign="center"><img src="images/Arun%20Desai.jpeg" width="250"><br /><b>Arun Desai</b><br /><a href="https://github.com/htmw/F2026-EyeQ/blob/main/documents/personas/DUAL_Persona_2_Arun_Desai.docx.pdf">Screening Technician Persona PDF</a></td>
+    <td align="center" valign="center"><img src="images/Dr.%20Maya%20Rao.jpeg" width="250"><br /><b>Dr. Maya Rao</b><br /><a href="https://github.com/htmw/F2026-EyeQ/blob/main/documents/personas/DUAL_Persona_3_Maya_Rao.docx.pdf">Primary Care Physician Persona PDF</a></td>
   </tr>
 </table>
 
 ## User Stories w/ Acceptance Criteria
 
-- [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+- Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+- Sprint 2: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook *(links to be added)*
 
 ## Application Test Cases
 
-- [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-Team1/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-Team1/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
+- Sprint 1: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
+- Sprint 2: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook *(links to be added)*
