@@ -6,14 +6,15 @@
 
 </div>
 
-***
+---
 
 # Project Description
 
 The Dual Ocular Disease Screener is a web application that analyzes a fundus image of the eye and gives separate risk results for cataract and glaucoma. It is built for primary care physicians, optometrists, and patients who may be at risk and need a quick way to know if they should see an eye specialist. One shared deep learning model analyzes the image for both conditions and shows a heatmap of the parts of the image that were important for the result. If the image quality is not good or the model is not confident, the system recommends referring the patient to a specialist instead of giving a confident result. The model is also tested on independent external datasets to show how well it works on new data.
 
 [Project Description as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/project_description/Project_Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/project_description/Project_Description.docx)
-***
+
+---
 
 # Team Members
 
@@ -24,7 +25,7 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
     <td align="center" valign="center"><img src="images/Shridhi_1000x1000.png" width="250"><br />Shridhi Patel<br />(<a href="mailto:sp17432n@pace.edu">sp17432n@pace.edu</a>)<br />(<a href="mailto:patelshridhi15@gmail.com">patelshridhi15@gmail.com</a>)<br />Team Leader, ML Developer, Glaucoma Lead</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoami19@gmail.com">bhoami19@gmail.com</a>)<br />Full Stack Developer</td>
+    <td align="center" valign="center"><img src="images/Bhoami_1000x1000.png" width="250"><br />Bhoami Khona<br />(<a href="mailto:bk10823n@pace.edu">bk10823n@pace.edu</a>)<br />(<a href="mailto:bhoamikhona@gmail.com">bhoamikhona@gmail.com</a>)<br />Full Stack Developer</td>
     <td align="center" valign="center"><img src="images/Krushi_1000x1000.png" width="250"><br />Krushiben Patel<br />(<a href="mailto:kp85462n@pace.edu">kp85462n@pace.edu</a>)<br />(<a href="mailto:krushipatel314@gmail.com">krushipatel314@gmail.com</a>)<br />Data Pipeline, Backend Developer</td>
     <td align="center" valign="center"><img src="images/Ansh_1000x1000.png" width="250"><br />Ansh Kevadiya<br />(<a href="mailto:ak61253n@pace.edu">ak61253n@pace.edu</a>)<br />(<a href="mailto:kevadiyaansh1802@gmail.com">kevadiyaansh1802@gmail.com</a>)<br />ML Developer, Cataract Lead</td>
   </tr>
@@ -35,7 +36,7 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
   </tr>
 </table>
 
-***
+---
 
 # Project Design
 
@@ -126,29 +127,29 @@ sequenceDiagram
   end
 ```
 
-***
+---
 
 # Languages and Tools
 
-| Category | Technology | Logo | Use Case |
-|---|---|:---:|---|
-| Model / ML | Python | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30"> | Core language for the model and backend. |
-| Model / ML | PyTorch | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="30"> | Trains the shared CNN backbone and both binary classification heads. |
-| Model / ML | OpenCV | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-plain.svg" width="30"> | Image preprocessing and the blur/media-opacity checks run before scoring a photo. |
-| Model / ML | Weights & Biases | | Tracks training runs and the multi-task ablation experiments. |
-| Model / ML | Kaggle (ODIR-5K mirror) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30"> | Source for the ODIR-5K dataset used to train both heads. |
-| Backend | FastAPI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30"> | Serves the trained model as an inference API. |
-| Backend | Supabase (PostgreSQL) | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Database for users, sessions, patients, screenings and results. |
-| Backend | Supabase Storage | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="30"> | Stores uploaded fundus photos, preprocessed photos and heatmaps. |
-| Frontend | HTML | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30"> | Markup for the upload and results pages. |
-| Frontend | CSS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30"> | Styling for the frontend. |
-| Frontend | JavaScript | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"> | Client-side interactivity. |
-| Frontend | React + Vite | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30"> | Frontend framework for uploading a fundus photo and viewing screening results. |
-| Infra & Tooling | GitHub | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30"> | Version control, repo hosting, model checkpoints (GitHub Releases) and this wiki. |
-| Infra & Tooling | Vercel | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30"> | Hosts the frontend. |
-| Infra & Tooling | Render | | Hosts the back end API. |
+| Category        | Technology              |                                                     Logo                                                     | Use Case                                                                          |
+| --------------- | ----------------------- | :----------------------------------------------------------------------------------------------------------: | --------------------------------------------------------------------------------- |
+| Model / ML      | Python                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30">     | Core language for the model and backend.                                          |
+| Model / ML      | PyTorch                 |    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="30">    | Trains the shared CNN backbone and both binary classification heads.              |
+| Model / ML      | OpenCV                  |      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-plain.svg" width="30">       | Image preprocessing and the blur/media-opacity checks run before scoring a photo. |
+| Model / ML      | Weights & Biases        |                                                                                                              | Tracks training runs and the multi-task ablation experiments.                     |
+| Model / ML      | Kaggle (ODIR-5K mirror) |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30">     | Source for the ODIR-5K dataset used to train both heads.                          |
+| Backend         | FastAPI                 |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30">      | Serves the trained model as an inference API.                                     |
+| Backend         | Supabase (PostgreSQL)   | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Database for users, sessions, patients, screenings and results.                   |
+| Backend         | Supabase Storage        |   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="30">   | Stores uploaded fundus photos, preprocessed photos and heatmaps.                  |
+| Frontend        | HTML                    |      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="30">      | Markup for the upload and results pages.                                          |
+| Frontend        | CSS                     |       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="30">       | Styling for the frontend.                                                         |
+| Frontend        | JavaScript              | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="30"> | Client-side interactivity.                                                        |
+| Frontend        | React + Vite            |      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30">      | Frontend framework for uploading a fundus photo and viewing screening results.    |
+| Infra & Tooling | GitHub                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30">     | Version control, repo hosting, model checkpoints (GitHub Releases) and this wiki. |
+| Infra & Tooling | Vercel                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30">     | Hosts the frontend.                                                               |
+| Infra & Tooling | Render                  |                                                                                                              | Hosts the back end API.                                                           |
 
-***
+---
 
 # DUAL Final Artifacts
 
@@ -156,9 +157,9 @@ sequenceDiagram
 
 ### DUAL Technical Paper
 
-- View Technical Paper as PDF | Download Technical Paper as Word Document | LaTeX source *(links to be added)*
+- View Technical Paper as PDF | Download Technical Paper as Word Document | LaTeX source _(links to be added)_
 
-***
+---
 
 # CS691 Deliverables
 
@@ -184,28 +185,28 @@ sequenceDiagram
 
 ### Sprint 2
 
-- 2a) Watch Deliverable 3 Presentation Video | Click here to download mp4 File *(links to be added)*
-- 2b) View Deliverable 3 Presentation Slides as PDF | Download Deliverable 3 Presentation Slides as PowerPoint *(links to be added)*
-- 2c) Watch Sprint 2 Demo | Click here to download mp4 File *(links to be added)*
-- 2d) View all Sprint 2 Source Code | Front-End Source Code | Back-End Source Code *(links to be added)*
+- 2a) Watch Deliverable 3 Presentation Video | Click here to download mp4 File _(links to be added)_
+- 2b) View Deliverable 3 Presentation Slides as PDF | Download Deliverable 3 Presentation Slides as PowerPoint _(links to be added)_
+- 2c) Watch Sprint 2 Demo | Click here to download mp4 File _(links to be added)_
+- 2d) View all Sprint 2 Source Code | Front-End Source Code | Back-End Source Code _(links to be added)_
 
 ## Sprint Burndown Charts and Completed Tasks
 
 - [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
 - [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
-- Sprint 2 Burndown Chart | Sprint 2 Completed Tasks *(links to be added)*
+- Sprint 2 Burndown Chart | Sprint 2 Completed Tasks _(links to be added)_
 
 ## Sprint Planning
 
 - [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
 - [Sprint 2 Planning (recording)](https://youtu.be/oZ745z5M950) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
-- Sprint 3 Planning (recording) | Click here to download mp4 File *(links to be added)*
+- Sprint 3 Planning (recording) | Click here to download mp4 File _(links to be added)_
 
 ## Retrospectives
 
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
 - [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
-- Sprint 2 Retrospectives (recording) | Click here to download mp4 File *(links to be added)*
+- Sprint 2 Retrospectives (recording) | Click here to download mp4 File _(links to be added)_
 
 ## Team working agreement
 
@@ -217,11 +218,11 @@ sequenceDiagram
 - [Sequence Diagram](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.mmd)
 - [Class Diagram (UML)](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.mmd)
 
-***
+---
 
 # Additional Project Artifacts
 
-***
+---
 
 ## Product Personas
 
@@ -236,9 +237,9 @@ sequenceDiagram
 ## User Stories w/ Acceptance Criteria
 
 - Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
-- Sprint 2: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook *(links to be added)*
+- Sprint 2: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook _(links to be added)_
 
 ## Application Test Cases
 
 - Sprint 1: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
-- Sprint 2: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook *(links to be added)*
+- Sprint 2: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook _(links to be added)_
