@@ -185,7 +185,7 @@ sequenceDiagram
 
 ### Sprint 2
 
-- 2a) Watch Deliverable 3 Presentation Video | Click here to download mp4 File _(links to be added)_
+- 2a) [Watch Deliverable 3 Presentation Video](https://youtu.be/dtxocF-FQRk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_2/Sprint_2_Presentation.mp4)
 - 2b) View Deliverable 3 Presentation Slides as PDF | Download Deliverable 3 Presentation Slides as PowerPoint _(links to be added)_
 - 2c) Watch Sprint 2 Demo | Click here to download mp4 File _(links to be added)_
 - 2d) View all Sprint 2 Source Code | Front-End Source Code | Back-End Source Code _(links to be added)_
@@ -200,13 +200,13 @@ sequenceDiagram
 
 - [Sprint 1 Planning (recording)](https://youtu.be/61R214jgo4o) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_1_Planning.mp4)
 - [Sprint 2 Planning (recording)](https://youtu.be/oZ745z5M950) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_2_Planning.mp4)
-- Sprint 3 Planning (recording) | Click here to download mp4 File _(links to be added)_
+- [Sprint 3 Planning (recording)](https://youtu.be/9C5Jx0JKWLQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/sprint_planning/Sprint_3_Planning.mp4)
 
 ## Retrospectives
 
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
 - [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
-- Sprint 2 Retrospectives (recording) | Click here to download mp4 File _(links to be added)_
+- [Sprint 2 Retrospectives (recording)](https://youtu.be/nscvcHHKz-8) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_2_Retrospectives.mp4)
 
 ## Team working agreement
 
