@@ -236,8 +236,9 @@ sequenceDiagram
 
 ## User Stories w/ Acceptance Criteria
 
-- Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
-- Sprint 2: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook _(links to be added)_
+- Product Backlog (all sprints): [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+- Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_1.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_1.xlsx)
+- Sprint 2: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_2.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_2.xlsx)
 
 ## Application Test Cases
 
