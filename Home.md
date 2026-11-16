@@ -186,7 +186,7 @@ sequenceDiagram
 ### Sprint 2
 
 - 2a) [Watch Deliverable 3 Presentation Video](https://youtu.be/dtxocF-FQRk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_2/Sprint_2_Presentation.mp4)
-- 2b) View Deliverable 3 Presentation Slides as PDF | Download Deliverable 3 Presentation Slides as PowerPoint _(links to be added)_
+- 2b) [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_2/Sprint_2_Presentation.pdf) | [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_2/Sprint_2_Presentation.pptx)
 - 2c) [Watch Sprint 2 Demo](https://youtu.be/VbGgFNp30Zo) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_2/Sprint_2_Demo.mp4)
 - 2d) [View all Sprint 2 Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4/backend)
 
