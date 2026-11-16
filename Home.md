@@ -243,4 +243,4 @@ sequenceDiagram
 ## Application Test Cases
 
 - Sprint 1: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
-- Sprint 2: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook _(links to be added)_
+- Sprint 2: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.xlsx)
