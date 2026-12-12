@@ -142,6 +142,7 @@ sequenceDiagram
 | Model / ML      | OpenCV                  |      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-plain.svg" width="30">       | Image preprocessing and the blur/media-opacity checks run before scoring a photo. |
 | Model / ML      | Weights & Biases        |                                                                                                              | Tracks training runs and the multi-task ablation experiments.                     |
 | Model / ML      | Kaggle (ODIR-5K mirror) |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="30">     | Source for the ODIR-5K dataset used to train both heads.                          |
+| Model / ML      | ONNX Runtime            |                                                                                                              | Runs the exported seed-42 model in the live app: scores and heatmaps in one run.  |
 | Backend         | FastAPI                 |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-plain.svg" width="30">      | Serves the trained model as an inference API.                                     |
 | Backend         | Supabase (PostgreSQL)   | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="30"> | Database for users, sessions, patients, screenings and results.                   |
 | Backend         | Supabase Storage        |   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="30">   | Stores uploaded fundus photos, preprocessed photos and heatmaps.                  |
@@ -151,9 +152,8 @@ sequenceDiagram
 | Frontend        | React + Vite            |      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30">      | Frontend framework for uploading a fundus photo and viewing screening results.    |
 | Infra & Tooling | GitHub                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30">     | Version control, repo hosting, model checkpoints (GitHub Releases) and this wiki. |
 | Infra & Tooling | Vercel                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30">     | Hosts the frontend.                                                               |
-| Infra & Tooling | Render                  |                                                                                                              | Hosts the back end API.                                                           |
-
-*(Sprint 3 update to be added: hosting and model runtime used in the final app.)*
+| Infra & Tooling | Docker                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30">     | Packages the back end and the model for Google Cloud Run.                         |
+| Infra & Tooling | Google Cloud Run        | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="30"> | Hosts the back end API and the model.                                             |
 
 ---
 
