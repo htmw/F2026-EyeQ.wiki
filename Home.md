@@ -53,6 +53,8 @@ Dual uses a shared ResNet-50 backbone, pretrained on ImageNet, with two binary c
 
 **Architecture** (read left to right)
 
+*(Sprint 3 update to be added: real model and current hosting. The two diagrams below still show the Sprint 2 setup.)*
+
 ```mermaid
 flowchart LR
   subgraph DATA["Step 1: Data (scripts/)"]
@@ -149,15 +151,34 @@ sequenceDiagram
 | Infra & Tooling | Vercel                  |     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="30">     | Hosts the frontend.                                                               |
 | Infra & Tooling | Render                  |                                                                                                              | Hosts the back end API.                                                           |
 
+*(Sprint 3 update to be added: hosting and model runtime used in the final app.)*
+
 ---
 
 # DUAL Final Artifacts
 
+## Final MVP Demo
+
+- Watch MVP Demo Video | Download MVP Demo Video *(links to be added)*
+
 ## Application Manuals
+
+### User Manual
+
+- View User Manual as PDF | Download User Manual as Word Document *(links to be added)*
+
+### Deployment Manual
+
+- View Deployment Manual as PDF | Download Deployment Manual as Word Document *(links to be added)*
+
+### API Documentation
+
+- View API Documentation as PDF | Download API Documentation as Word Document *(links to be added)*
 
 ### DUAL Technical Paper
 
 - [View Technical Paper as PDF](https://github.com/htmw/F2026-EyeQ/blob/develop/documents/technical_paper/EyeQ_DUAL_Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/F2026-EyeQ/raw/develop/documents/technical_paper/EyeQ_DUAL_Technical_Paper.docx) | [View LaTeX source](https://github.com/htmw/F2026-EyeQ/blob/develop/documents/technical_paper/paper.tex)
+- *(final version links to be added; the links above are the Sprint 2 draft)*
 
 ---
 
@@ -190,11 +211,19 @@ sequenceDiagram
 - 2c) [Watch Sprint 2 Demo](https://youtu.be/VbGgFNp30Zo) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_2/Sprint_2_Demo.mp4)
 - 2d) [View all Sprint 2 Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/0b614eefb4ff336de1eeb2bb6f4aa0cf2acb46f4/backend)
 
+### Sprint 3
+
+- 3a) Watch Deliverable 4 Presentation Video | Click here to download mp4 File *(links to be added)*
+- 3b) View Deliverable 4 Presentation Slides as PDF | Download Deliverable 4 Presentation Slides as PowerPoint *(links to be added)*
+- 3c) Watch MVP Demo | Click here to download mp4 File *(links to be added)*
+- 3d) View all MVP Source Code | Front-End Source Code | Back-End Source Code *(links to be added)*
+
 ## Sprint Burndown Charts and Completed Tasks
 
 - [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
 - [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
 - [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_2_Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_2_Completed_Tasks.png)
+- Sprint 3 Burndown Chart | Sprint 3 Completed Tasks *(links to be added)*
 
 ## Sprint Planning
 
@@ -207,6 +236,7 @@ sequenceDiagram
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
 - [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
 - [Sprint 2 Retrospectives (recording)](https://youtu.be/nscvcHHKz-8) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_2_Retrospectives.mp4)
+- Sprint 3 Retrospectives (recording) | Click here to download mp4 File *(links to be added)*
 
 ## Team working agreement
 
@@ -214,9 +244,12 @@ sequenceDiagram
 
 ## Architecture Diagram
 
+*(Sprint 3 versions to be added. The diagrams below are the Sprint 2 versions.)*
+
 - [Conceptual Diagram](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Conceptual_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Conceptual_Diagram.mmd)
 - [Sequence Diagram](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Sequence_Diagram.mmd)
 - [Class Diagram (UML)](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.png) | [Mermaid source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/architecture_diagrams/Class_Diagram.mmd)
+- Use Case Diagram | Mermaid source *(links to be added)*
 
 ---
 
@@ -236,11 +269,13 @@ sequenceDiagram
 
 ## User Stories w/ Acceptance Criteria
 
-- Product Backlog (all sprints): [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+- Product Backlog (all sprints, *final version to be added*): [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
 - Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_1.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_1.xlsx)
 - Sprint 2: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_2.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_2.xlsx)
+- Sprint 3: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook *(links to be added)*
 
 ## Application Test Cases
 
 - Sprint 1: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
 - Sprint 2: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.xlsx)
+- Sprint 3: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook *(links to be added)*
