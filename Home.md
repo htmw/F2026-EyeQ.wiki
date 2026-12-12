@@ -159,6 +159,10 @@ sequenceDiagram
 
 # DUAL Final Artifacts
 
+## Live Application
+
+- [Open Live Application (Vercel)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs (Google Cloud Run)](https://eyeq-backend-138339220996.us-west1.run.app/docs)
+
 ## Final MVP Demo
 
 - Watch MVP Demo Video | Download MVP Demo Video *(links to be added)*
@@ -197,9 +201,9 @@ sequenceDiagram
 
 - 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/z8uH5ckdVxc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
 - 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
-- 1c) [Prototype (live app)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs](https://dual-eyeq-backend.onrender.com/docs)
+- 1c) [Prototype (live app)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs](https://eyeq-backend-138339220996.us-west1.run.app/docs)
   - To sign in and test (temporary, until the in-app login screen is added in Sprint 2):
-    1. Open the [Back-End API Docs](https://dual-eyeq-backend.onrender.com/docs). The first load can take up to a minute while the server wakes up.
+    1. Open the [Back-End API Docs](https://eyeq-backend-138339220996.us-west1.run.app/docs). The first load can take up to a minute while the server wakes up.
     2. Open **POST /auth/login**, click **Try it out**, replace the request body with `{"email": "demo.clinician@example.com", "password": "demo"}`, then click **Execute**.
     3. In the same browser, open the [prototype](https://dual-eyeq-frontend.vercel.app/) and use the menu to go to Upload or History.
   - Known limitations: reloading any page other than Home shows a 404; the doctor name and the Sign Out button in the top bar are placeholders; Safari may block the sign-in, so use Chrome. All patients are fictional and the scores come from a mock model.
