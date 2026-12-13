@@ -162,6 +162,7 @@ sequenceDiagram
 ## Live Application
 
 - [Open Live Application (Vercel)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs (Google Cloud Run)](https://eyeq-backend-138339220996.us-west1.run.app/docs)
+- Demo accounts (made up, password `demo` for all): emily.geller@example.com, daniel.huntington@example.com, priya.raman@example.com
 
 ## Final MVP Demo
 
@@ -202,11 +203,7 @@ sequenceDiagram
 - 1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/z8uH5ckdVxc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.mp4)
 - 1b) [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_1/Sprint_1_Presentation.pdf) | [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Presentation.pptx)
 - 1c) [Prototype (live app)](https://dual-eyeq-frontend.vercel.app/) | [Back-End API Docs](https://eyeq-backend-138339220996.us-west1.run.app/docs)
-  - To sign in and test (temporary, until the in-app login screen is added in Sprint 2):
-    1. Open the [Back-End API Docs](https://eyeq-backend-138339220996.us-west1.run.app/docs). The first load can take up to a minute while the server wakes up.
-    2. Open **POST /auth/login**, click **Try it out**, replace the request body with `{"email": "demo.clinician@example.com", "password": "demo"}`, then click **Execute**.
-    3. In the same browser, open the [prototype](https://dual-eyeq-frontend.vercel.app/) and use the menu to go to Upload or History.
-  - Known limitations: reloading any page other than Home shows a 404; the doctor name and the Sign Out button in the top bar are placeholders; Safari may block the sign-in, so use Chrome. All patients are fictional and the scores come from a mock model.
+  - This was the Sprint 1 prototype. The current app has its own sign-in page; see Live Application at the top.
 - 1d) [Watch Sprint 1 Demo](https://youtu.be/ofQa3knQR_A) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_1/Sprint_1_Demo.mp4)
 - 1e) [View all Sprint 1 Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/335db4d26fd52eaa2b68188b1e7b28aee9791879/backend)
 
@@ -219,10 +216,10 @@ sequenceDiagram
 
 ### Sprint 3
 
-- 3a) Watch Deliverable 4 Presentation Video | Click here to download mp4 File *(links to be added)*
+- 3a) [Watch Deliverable 4 Presentation Video](https://youtu.be/e_PZzal1lHk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Presentation.mp4)
 - 3b) View Deliverable 4 Presentation Slides as PDF | Download Deliverable 4 Presentation Slides as PowerPoint *(links to be added)*
 - 3c) [Watch MVP Demo](https://youtu.be/deIN-bok2lk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Demo.mp4)
-- 3d) View all MVP Source Code | Front-End Source Code | Back-End Source Code *(links to be added)*
+- 3d) [View all MVP Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549/backend)
 
 ## Sprint Burndown Charts and Completed Tasks
 
@@ -242,7 +239,7 @@ sequenceDiagram
 - [Sprint 0 Retrospectives (recording)](https://youtu.be/F4Pk0zLH-Zc) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_0_Retrospectives.mp4)
 - [Sprint 1 Retrospectives (recording)](https://youtu.be/YQ0QTzQunxQ) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_1_Retrospectives.mp4)
 - [Sprint 2 Retrospectives (recording)](https://youtu.be/nscvcHHKz-8) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_2_Retrospectives.mp4)
-- Sprint 3 Retrospectives (recording) | Click here to download mp4 File *(links to be added)*
+- [Sprint 3 Retrospectives (recording)](https://youtu.be/-BiQcvTTIq0) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/retrospectives/Sprint_3_Retrospectives.mp4)
 
 ## Team working agreement
 
