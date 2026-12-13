@@ -165,7 +165,7 @@ sequenceDiagram
 
 ## Final MVP Demo
 
-- Watch MVP Demo Video | Download MVP Demo Video *(links to be added)*
+- [Watch MVP Demo Video](https://youtu.be/deIN-bok2lk) | [Download MVP Demo Video](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Demo.mp4)
 
 ## Application Manuals
 
@@ -221,7 +221,7 @@ sequenceDiagram
 
 - 3a) Watch Deliverable 4 Presentation Video | Click here to download mp4 File *(links to be added)*
 - 3b) View Deliverable 4 Presentation Slides as PDF | Download Deliverable 4 Presentation Slides as PowerPoint *(links to be added)*
-- 3c) Watch MVP Demo | Click here to download mp4 File *(links to be added)*
+- 3c) [Watch MVP Demo](https://youtu.be/deIN-bok2lk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Demo.mp4)
 - 3d) View all MVP Source Code | Front-End Source Code | Back-End Source Code *(links to be added)*
 
 ## Sprint Burndown Charts and Completed Tasks
