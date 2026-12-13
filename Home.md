@@ -226,7 +226,7 @@ sequenceDiagram
 - [Sprint 0 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_0_Completed_Tasks.png)
 - [Sprint 1 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_1_Burndown.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_1_Completed_Tasks.png)
 - [Sprint 2 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_2_Burndown.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/F2026-EyeQ/blob/main/documents/completed_tasks/Sprint_2_Completed_Tasks.png)
-- Sprint 3 Burndown Chart | Sprint 3 Completed Tasks *(links to be added)*
+- [Sprint 3 Burndown Chart](https://github.com/htmw/F2026-EyeQ/blob/main/documents/burndown_charts/Sprint_3_Burndown.png) | Sprint 3 Completed Tasks *(link to be added)*
 
 ## Sprint Planning
 
