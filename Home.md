@@ -180,7 +180,7 @@ sequenceDiagram
 
 ### API Documentation
 
-- View API Documentation as PDF | Download API Documentation as Word Document *(links to be added)*
+- [View API Documentation as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/manuals/DUAL_API_Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/manuals/DUAL_API_Documentation.docx)
 
 ### DUAL Technical Paper
 
