@@ -217,7 +217,7 @@ sequenceDiagram
 ### Sprint 3
 
 - 3a) [Watch Deliverable 4 Presentation Video](https://youtu.be/e_PZzal1lHk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Presentation.mp4)
-- 3b) View Deliverable 4 Presentation Slides as PDF | Download Deliverable 4 Presentation Slides as PowerPoint *(links to be added)*
+- 3b) [View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/presentations/sprint_3/Sprint_3_Presentation.pdf) | [Download Deliverable 4 Presentation Slides as PowerPoint](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Presentation.pptx)
 - 3c) [Watch MVP Demo](https://youtu.be/deIN-bok2lk) | [Click here to download mp4 File](https://github.com/htmw/F2026-EyeQ/raw/main/documents/presentations/sprint_3/Sprint_3_Demo.mp4)
 - 3d) [View all MVP Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549) | [Front-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549/frontend) | [Back-End Source Code](https://github.com/htmw/F2026-EyeQ/tree/13697a405788c07ad3d20068b5bf083c65e14549/backend)
 
