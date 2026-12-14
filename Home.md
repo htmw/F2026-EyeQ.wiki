@@ -184,8 +184,7 @@ sequenceDiagram
 
 ### DUAL Technical Paper
 
-- [View Technical Paper as PDF](https://github.com/htmw/F2026-EyeQ/blob/develop/documents/technical_paper/EyeQ_DUAL_Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/F2026-EyeQ/raw/develop/documents/technical_paper/EyeQ_DUAL_Technical_Paper.docx) | [View LaTeX source](https://github.com/htmw/F2026-EyeQ/blob/develop/documents/technical_paper/paper.tex)
-- *(final version links to be added; the links above are the Sprint 2 draft)*
+- [View Technical Paper as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/technical_paper/EyeQ_DUAL_Technical_Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/technical_paper/EyeQ_DUAL_Technical_Paper.docx) | [View LaTeX source](https://github.com/htmw/F2026-EyeQ/blob/main/documents/technical_paper/paper.tex)
 
 ---
 
