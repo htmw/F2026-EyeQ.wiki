@@ -272,10 +272,10 @@ All four diagrams are drawn in Mermaid on the [Architecture Diagrams](https://gi
 
 ## User Stories w/ Acceptance Criteria
 
-- Product Backlog (all sprints, *final version to be added*): [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
+- Product Backlog (all sprints, final version): [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories.xlsx)
 - Sprint 1: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_1.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_1.xlsx)
 - Sprint 2: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_2.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_2.xlsx)
-- Sprint 3: View User Stories Spreadsheet as PDF | View User Stories Spreadsheet as Excel Workbook *(links to be added)*
+- Sprint 3: [View User Stories Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/user_stories/DUAL_User_Stories_Sprint_3.pdf) | [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/user_stories/DUAL_User_Stories_Sprint_3.xlsx)
 
 ## Application Test Cases
 
