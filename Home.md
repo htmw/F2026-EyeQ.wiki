@@ -281,4 +281,4 @@ All four diagrams are drawn in Mermaid on the [Architecture Diagrams](https://gi
 
 - Sprint 1: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases.xlsx)
 - Sprint 2: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases_Sprint_2.xlsx)
-- Sprint 3: View Test Cases Spreadsheet as PDF | View Test Cases Spreadsheet as Excel Workbook *(links to be added)*
+- Sprint 3: [View Test Cases Spreadsheet as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/test_cases/DUAL_Test_Cases_Sprint_3.pdf) | [View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/F2026-EyeQ/raw/main/documents/test_cases/DUAL_Test_Cases_Sprint_3.xlsx)
