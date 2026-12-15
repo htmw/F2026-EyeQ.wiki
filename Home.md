@@ -172,11 +172,11 @@ sequenceDiagram
 
 ### User Manual
 
-- View User Manual as PDF | Download User Manual as Word Document *(links to be added)*
+- [View User Manual as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/manuals/DUAL_User_Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/manuals/DUAL_User_Manual.docx)
 
 ### Deployment Manual
 
-- View Deployment Manual as PDF | Download Deployment Manual as Word Document *(links to be added)*
+- [View Deployment Manual as PDF](https://github.com/htmw/F2026-EyeQ/blob/main/documents/manuals/DUAL_Deployment_Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-EyeQ/raw/main/documents/manuals/DUAL_Deployment_Manual.docx)
 
 ### API Documentation
 
