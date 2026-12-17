@@ -18,6 +18,11 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
 
 # Team Members
 
+<p align="center">
+  <img src="https://github.com/htmw/F2026-EyeQ/raw/main/documents/team_photo/Team_EyeQ.jpg" alt="Team EyeQ group photo in front of the project title slide" width="800"><br />
+  <em>Team EyeQ, CS691 Capstone, Pace University, Fall 2026</em>
+</p>
+
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="images/Anel_1000x1000.png" width="250"><br />Anel Bazarbayeva<br />(<a href="mailto:ab21376n@pace.edu">ab21376n@pace.edu</a>)<br />(<a href="mailto:anel.bazarbayeva95@gmail.com">anel.bazarbayeva95@gmail.com</a>)<br />Scrum Master, MLOps/Integration Developer</td>
