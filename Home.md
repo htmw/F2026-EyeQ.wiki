@@ -36,7 +36,7 @@ The Dual Ocular Disease Screener is a web application that analyzes a fundus ima
   </tr>
   <tr>
     <td align="center" valign="center"><img src="images/Smit_1000x1000.png" width="250"><br />Smit Meghapara<br />(<a href="mailto:sm76879n@pace.edu">sm76879n@pace.edu</a>)<br />(<a href="mailto:smeet.meghapara@gmail.com">smeet.meghapara@gmail.com</a>)<br />ML Developer, Interpretability & Safety</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/142d22ad-cbd0-402e-b7c1-5c830eae8040" width="250"><br />Prof. Henry Wong<br />Professor, Course Instructor</td>
+    <td align="center" valign="top"><img src="https://github.com/user-attachments/assets/142d22ad-cbd0-402e-b7c1-5c830eae8040" width="250"><br />Prof. Henry Wong<br />Professor, Course Instructor</td>
     <td></td>
   </tr>
 </table>
